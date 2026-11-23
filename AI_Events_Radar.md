@@ -2,6 +2,10 @@
 
 A weekly-curated list of notable upcoming AI conferences, summits, and events, filtered for strategic relevance to AI strategy/digital solutions work in the agriculture and animal genetics industry. Categories tracked: Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI, Vendor Conferences, C-Suite & Executive Forums.
 
+## Week of 2026-11-23
+
+No new qualifying events found this week. Searches were run across all six tracked categories (Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI). Candidates checked and excluded for falling below the quality bar or lacking verifiable organizer prestige/details: "AI World Congress 2026" (London, Nov 25–26, 2026) — boutique organizer, no verified major backing; "AI Summit Europe 2026" (Vilnius, Nov 24–27, 2026) — aggregator listing only, unclear organizer prestige; "ICNGAIT 2026" — conflicting dates/venues across listings (Sydney vs. Beijing vs. Amsterdam), looks like a conference-mill, unverifiable; "Genes 2027" (Zürich, Sept 8–10, 2027) — resurfaced, still a pay-to-present-style academic conference, consistent with prior exclusion; BizClik's "SuperIntelligence Summit" (London, May 10–11, 2027) — resurfaced, still a first-edition commercial media event, consistent with prior exclusion; "Leaders In AI Summit" (Institute for AI Transformation, various 2027 cities) — boutique commercial series with several venues still TBD and no established track record. No changes (date, venue, or cancellation) were identified for any previously tracked event; the Geneva AI Summit 2027 (June 21–22, 2027, Palexpo) and ISAG 2027 dates were re-confirmed unchanged against their official sites.
+
 ## Week of 2026-11-16
 
 ### Genomic/Bio AI
