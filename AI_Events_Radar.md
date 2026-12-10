@@ -2,6 +2,44 @@
 
 A weekly-curated list of notable upcoming AI conferences, summits, and events, filtered for strategic relevance to AI strategy/digital solutions work in the agriculture and animal genetics industry. Categories tracked: Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI, Vendor Conferences, C-Suite & Executive Forums.
 
+## Week of 2026-12-10
+
+### Updates to previously listed events
+
+- **AI for Good Global Summit 2027 — dates changed to June 21–24, 2027 (Palexpo, Geneva).** Previously logged (2026-08-24 entry) as "week of July 21–25, 2027." ITU's own materials (an ITU Hub article from November 2026 and an ITU invitation circular) now place the summit on June 21–24, 2027, back-to-back with the already-tracked Geneva AI Summit (June 21–22) and the WSIS Forum (June 21–25) as a combined "Geneva Digital Week." Aggregator listings showing June 21–25 appear to reflect the combined week. The original entry was updated in place. Flagged: direct fetch of itu.int was blocked by this environment's network policy, so this relies on search-indexed ITU content.
+  Source: https://www.itu.int/hub/2026/11/the-next-chapter-for-ai-in-geneva/
+
+### Strategy & Governance
+
+- **ACM FAccT 2027 (10th ACM Conference on Fairness, Accountability, and Transparency)** — June 21–24, 2027, Porto, Portugal. [Strategy & Governance]
+  Why it matters: ACM's flagship interdisciplinary research conference on responsible AI (fairness, accountability, transparency, and algorithmic auditing). It is one of the most-cited academic venues shaping AI-governance and AI-audit practice, and this is its 10th edition. Flagged: the dates come from the official call for papers, while the Porto location is confirmed only by secondary sources (Wikipedia's conference table and deadline trackers). It also overlaps the Geneva AI Summit / AI for Good week.
+  Source: https://facctconference.org/2027/cfp.html
+
+### Agentic AI / Science AI
+
+- **ICML 2027 (44th International Conference on Machine Learning)** — July 31–August 6, 2027 (expo July 31; tutorials Aug 1; main conference Aug 2–4; workshops Aug 5–6), Riocentro, Rio de Janeiro, Brazil. [Agentic AI, Science AI]
+  Why it matters: One of the three flagship machine-learning research conferences, alongside NeurIPS and ICLR, and its first edition in South America. Recent editions have carried major agent, reasoning, and AI-for-science workshop tracks. The dates and city are stated in ICML's official call for papers; the Riocentro venue comes from third-party listings.
+  Source: https://icml.cc/Conferences/2027/CallForPapers
+
+- **IJCAI-27 (International Joint Conference on Artificial Intelligence)** — August 7–13, 2027, Kyoto, Japan, with a second segment/satellite in Hengqin, China, August 15–17, 2027. [Agentic AI, Science AI]
+  Why it matters: IJCAI is the longest-running general AI research conference (since 1969) and a core venue for multi-agent systems, planning, and AI-for-science research. The conference chair is Sarit Kraus (Bar-Ilan), a leading multi-agent-systems researcher. Dates and both locations are confirmed on IJCAI's own future-conferences page.
+  Source: https://www.ijcai.org/future_conferences
+
+### Enterprise AI
+
+- **Microsoft Build 2027** — June 9–10, 2027, San Francisco, CA, USA. [Enterprise AI, Vendor Conferences]
+  Why it matters: Microsoft's flagship developer conference and a primary launch venue for Azure AI Foundry, Copilot, and agent-platform announcements that drive enterprise AI tooling roadmaps. This edition moves back to San Francisco. Flagged: the dates were reported by Thurrott, citing a December 2, 2026 Microsoft Developer post. Older aggregator listings still show projected Seattle/May dates, and the official Build site could not be checked from this environment, so confirm with Microsoft before planning travel.
+  Source: https://www.thurrott.com/microsoft/344469/microsoft-build-is-going-back-to-san-francisco-on-june-9-10-2027
+
+Several additional candidates were checked this week and excluded or deferred:
+- **ICLR 2027:** third-party listings put it at the Moscone Center, San Francisco, around April 26–30, 2027, but the indexed official page still shows the location as "to be announced" and workshop dates conflict. Deferred until iclr.cc confirms.
+- **ADSA 2027 Annual Meeting** (June 27–30, 2027, Raleigh, NC): confirmed on adsa.org and the flagship dairy-science meeting, but no AI-specific programming has been announced yet. Excluded for now; worth re-checking when the program posts.
+- **Interbull 2027 and MLCB 2027:** no confirmed dates or location found.
+- **SciFM 2027:** announced, but still has no date or venue.
+- **Private "Agentic AI Summit"** (San Francisco, Aug 20–21, 2027): aggregator-only, with no identifiable major organizer.
+
+No cancellation, postponement, or venue change was found for any other tracked event. ISMB/ECCB 2027, RECOMB 2027, PSB 2027, ISCB UK 2027, the EMBO|EMBL AI and Biology symposium, the AI for Agriculture Conference (Kentucky), AI4AS 2027 and the Geneva AI Summit 2027 all resurfaced with details unchanged.
+
 ## Week of 2026-12-07
 
 No new qualifying events found this week. Searches were run across all six tracked categories (Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI). Candidates checked this week and excluded as duplicates of already-tracked events, below the quality bar, or out of scope: GA4GH April Connect 2027 (Hinxton, UK, reported Apr 27–30) and the GA4GH 15th Plenary (reported Cape Town or elsewhere, Sept 2027) are sourced only from third-party aggregators with no official GA4GH.org confirmation and conflicting dates across sources; Enterprise AI World 2027 has no organizer-confirmed date/venue yet (only an aggregator estimate); the IT Revolution "Enterprise AI Summit" Portland 2027 edition remains the same ongoing series as the already-tracked Charlotte 2026 event; "Leaders In AI Summit" (Institute for AI Transformation) and Data Summit 2027 (Boston) remain excluded for boutique-commercial/general-data-conference reasons noted in prior weeks; the REAIM Summit 2027 (Kenya, April, "Responsible AI in the Military Domain") is a legitimate major government-backed governance summit but is scoped to military AI applications, outside this radar's strategic focus on enterprise/agriculture/genomics AI; a Keystone Symposia "Computational Drug Discovery" meeting (Banff, Feb 22–25, 2027) and a CHI "AI-Powered Drug and Target Discovery" inaugural event (Jan 19–20, 2027) are credible but focused on human pharma/antibody drug discovery rather than animal genetics or agriculture, and the CHI event is also a first edition; AgentCon Amsterdam (June 24, 2027) is an invite-only regional meetup without established independent prestige; and World Agri-Tech, PAG 34, RECOMB 2027, ISCB UK 2027, PSB 2027, AI4AS 2027, Herd '27, AAABG 2027, 4th U.S. Precision Livestock Farming Conference, Genome Informatics, and the Geneva AI Summit 2027 all resurfaced but are already logged in earlier weekly entries with no material changes (dates/venues re-confirmed unchanged where checked). No cancellation, postponement, or venue-change signal was found for any previously tracked event.
@@ -381,9 +419,9 @@ No further qualifying new events were found this week in Agentic AI, Enterprise 
 
 ### Strategy & Governance
 
-- **AI for Good Global Summit 2027** — Week of July 21–25, 2027 (exact days TBD), Geneva (Palexpo), Switzerland. [Strategy & Governance]
-  Why it matters: The ITU's (a UN specialized agency) flagship, long-running AI platform summit (running since 2017), organized with 50+ UN agencies and the Swiss government, drawing thousands of attendees including heads of state and major tech leaders; distinct from the separately tracked Geneva AI Summit 2027 (June 21–22, 2027), which is the Bletchley/Seoul/Paris/India-lineage government summit.
-  Source: https://aiforgood.itu.int/summit27/
+- **AI for Good Global Summit 2027** — **June 21–24, 2027** (updated 2026-12-10; previously logged as "week of July 21–25, 2027"), Geneva (Palexpo), Switzerland. [Strategy & Governance]
+  Why it matters: The ITU's (a UN specialized agency) flagship, long-running AI platform summit (running since 2017), organized with 50+ UN agencies and the Swiss government, drawing thousands of attendees including heads of state and major tech leaders; distinct from the separately tracked Geneva AI Summit 2027 (June 21–22, 2027), which is the Bletchley/Seoul/Paris/India-lineage government summit, now running back-to-back with it during a combined "Geneva Digital Week" (with the WSIS Forum, June 21–25).
+  Source: https://aiforgood.itu.int/summit27/ ; https://www.itu.int/hub/2026/11/the-next-chapter-for-ai-in-geneva/
 
 ### Agentic AI
 
