@@ -2,6 +2,35 @@
 
 A weekly-curated list of notable upcoming AI conferences, summits, and events, filtered for strategic relevance to AI strategy/digital solutions work in the agriculture and animal genetics industry. Categories tracked: Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI, Vendor Conferences, C-Suite & Executive Forums.
 
+## Week of 2026-12-14
+
+### Agentic AI
+
+- **ACL 2027 (65th Annual Meeting of the Association for Computational Linguistics)** — August 17–22, 2027, Kyoto, Japan (hybrid). [Agentic AI, Science AI]
+  Why it matters: ACL is the flagship research conference for natural-language processing and large language models, and recent editions have carried large tracks on LLM agents, tool use, and reasoning. It is a leading indicator of the methods that later show up in enterprise agent platforms. The dates and city come from the official ACL 2027 site and the ACL first call for papers. Flagged: the exact venue building is not yet posted. One third-party source names the Kyoto International Conference Center. A direct fetch of 2027.aclweb.org was blocked by this environment's network policy, so this relies on search-indexed official content.
+  Source: https://www.aclweb.org/portal/content/acl-2027-first-call-papers
+
+### Enterprise AI
+
+- **Snowflake Summit 2027** — June 7–10, 2027, Moscone Center, San Francisco, CA, USA. [Enterprise AI, Vendor Conferences]
+  Why it matters: Snowflake's flagship annual customer conference and the main counterpart to the already-tracked Databricks Data + AI Summit, which is in the same city two weeks later. Its 2026 theme was "Making AI Real for Business," centered on enterprise data platforms, AI agents over governed data, and AI adoption at scale. The dates and venue appear on Snowflake's own register and keynote pages as a save-the-date. Flagged: registration is not yet open, and a direct fetch of snowflake.com was blocked by this environment's network policy. One aggregator's projected June 2–5 date contradicts the official pages and should be ignored.
+  Source: https://www.snowflake.com/summit/register/
+
+- **Gartner Data & Analytics Summit 2027 (Orlando)** — March 8–10, 2027, Gaylord Palms Resort & Convention Center, Orlando, FL, USA. [Enterprise AI, Strategy & Governance]
+  Why it matters: This is Gartner's flagship North American edition of the data and analytics summit, and it is larger than the already-tracked London edition (May 11–12, 2027). Its agenda centers on AI strategy, generative and agentic AI, and data and AI governance for chief data, analytics and AI officers. The dates and venue are on Gartner's own conference venue and agenda pages and in a 2027 hotel-listing document.
+  Source: https://www.gartner.com/en/conferences/na/data-analytics-us/venue-travel
+
+Several additional candidates were checked this week and excluded or deferred:
+- **ICLR 2027:** still deferred. The official dates page shows main sessions April 26–28, 2027, but the location is still "to be announced," and the workshop dates conflict with third-party listings that name the Moscone Center in San Francisco.
+- **ASAS-CSAS-WSASAS 2027 Annual Meeting** (June 27–July 1, 2027, Sacramento): confirmed on asas.org and the flagship North American animal-science meeting. It is excluded for now because no AI-specific programming has been announced, which matches the treatment of ADSA 2027. Worth re-checking when the program posts.
+- **Not yet announced:** Google I/O 2027, Anthropic Code with Claude 2027, Interbull/ICAR 2027, ECPA 2027 and NVIDIA GTC Paris/Washington D.C. 2027 have no official dates. Aggregator estimates were ignored.
+- **ICPA "2027" listings** (Rome, Tallinn) are conference-mill listings and were excluded. The real 18th ICPA is in July 2028 (University of Georgia).
+
+No date, venue or cancellation change was found for any tracked event:
+- NVIDIA GTC 2027 still lists March 14–18 (workshops March 14).
+- The Geneva AI Summit 2027 is still June 21–22. The only new detail is that the UAE will co-chair it with Switzerland, with Fabiola Gianotti as Switzerland's appointed delegate.
+- The UN Global Dialogue (May 3–4, 2027), AI4AS 2027, the AIC Conference 2027, the AI for Agriculture Conference (Kentucky) and the 4th U.S. Precision Livestock Farming Conference all resurfaced with details unchanged.
+
 ## Week of 2026-12-10
 
 ### Updates to previously listed events
