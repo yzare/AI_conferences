@@ -2,6 +2,16 @@
 
 A weekly-curated list of notable upcoming AI conferences, summits, and events, filtered for strategic relevance to AI strategy/digital solutions work in the agriculture and animal genetics industry. Categories tracked: Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI, Vendor Conferences, C-Suite & Executive Forums.
 
+## Week of 2026-12-21
+
+### Enterprise AI
+
+- **The AI Summit London 2027** — June 9–10, 2027, Tobacco Dock, London, UK. [Enterprise AI, Strategy & Governance]
+  Why it matters: Informa's flagship European enterprise AI event, run as the anchor of London Tech Week and complementing the already-tracked The AI Summit New York. Its agenda centers on enterprise AI adoption, generative and agentic AI, and responsible AI. Flagged: the official Informa series page lists "9-10 June 2027" at Tobacco Dock, but registration is not yet open, one third-party trade listing still shows the dates as TBD, and a direct fetch of the official site was not possible this week, so this relies on search-indexed content. Confirm before planning travel.
+  Source: https://london.theaisummit.com/ai-summit-event-series/
+
+Candidates checked and excluded or deferred this week: Ai4 Las Vegas 2027 (reported Aug 2–5, Venetian) appears only on third-party listings (the official Ai4 page could not be checked), so it is deferred until confirmed, given that Ai4 2026 is already tracked; World Summit AI Amsterdam (reported Oct 6–7, 2027) is only on a calendar listing, with no official page confirmed; AI Summit North America San Diego (Mar 30–Apr 1, 2027) leans toward Microsoft tooling and has no confirmed organizer prestige; the IDC AI Leadership Summit New York and the Institute for AI Transformation "Leaders in AI" series stay excluded for the reasons given in earlier weeks; the Business Transformation World Summit "Agentic AI Summit" (Orlando, Jan 25-27, 2027) stays excluded as before. ICLR 2027 is still deferred: the official site says only "West Coast North America," with main sessions April 26–28, 2027, and the Moscone Center location comes from third parties only. AI for Agriculture Conference (Kentucky, Mar 30–Apr 1, 2027), AI4AS 2027, Herd '27, the 4th U.S. Precision Livestock Farming Conference (May 24–27, 2027), the AIC Conference 2027 and World Agri-Tech San Francisco 2027 resurfaced with details unchanged. No cancellation, postponement or venue change was found for any other tracked event.
+
 ## Week of 2026-12-14
 
 ### Agentic AI
