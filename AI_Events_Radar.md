@@ -2,6 +2,60 @@
 
 A weekly-curated list of notable upcoming AI conferences, summits, and events, filtered for strategic relevance to AI strategy/digital solutions work in the agriculture and animal genetics industry. Categories tracked: Strategy & Governance, Agentic AI, Enterprise AI, Science AI, Agriculture AI, Genomic/Bio AI, Vendor Conferences, C-Suite & Executive Forums.
 
+## Week of 2026-12-28
+
+Verification note: direct fetches of organizer sites were blocked by this environment's network policy, so every entry below relies on search-indexed page content. Confirm on the linked page before booking.
+
+### Agentic AI
+
+- **Agentic AI Summit 2027 (Berkeley RDI)** — August 20–21, 2027, San Francisco, CA, USA (free livestream offered). [Agentic AI, Enterprise AI]
+  Why it matters: Hosted by Berkeley RDI and the Responsible Decentralized Intelligence Foundation; organizers report about 4,000 in-person attendees in 2026 (their pages give differing online figures) and aim for 5,000+ in 2027. Correction: the 2026-12-10 entry excluded a "private Agentic AI Summit" on these dates as aggregator-only; an official Berkeley RDI page now identifies the organizer.
+  Source: https://rdi.berkeley.edu/events/agentic-ai-summit-2027
+
+- **AGNTCon + MCPCon North America 2027** — April 28–29, 2027, Moscone Center, San Francisco, CA, USA. [Agentic AI]
+  Why it matters: The Agentic AI Foundation's (Linux Foundation) conference on agent standards and the Model Context Protocol.
+  Source: https://aaif.io/events
+
+- **AGNTCon + MCPCon Europe 2027** — September 15–16, 2027, London, UK. [Agentic AI]
+  Why it matters: European edition of the same series. Previously deferred (2026-11-02) as aggregator-only; the dates now appear on the foundation's and Linux Foundation's event listings.
+  Source: https://aaif.io/events
+
+- **USENIX SAIS '27 (Conference on Secure Agentic-AI Systems)** — June 7–8, 2027, Hyatt Regency Santa Clara, Santa Clara, CA, USA. [Agentic AI, Strategy & Governance]
+  Why it matters: A USENIX research conference devoted to the safety, security and privacy of AI agents (prompt injection, data leakage, tool-integration security), relevant to any enterprise agent rollout.
+  Source: https://www.usenix.org/conference/sais27
+
+### Strategy & Governance
+
+- **Global AI Summit (GAIN), 4th edition** — September 7–9, 2027, Riyadh, Saudi Arabia. [Strategy & Governance, Enterprise AI]
+  Why it matters: Government summit run by the Saudi Data & AI Authority (SDAIA), rescheduled from September 2026. Agenda and registration details had not been found.
+  Source: https://www.arabnews.com/saudi-arabia/sdaia-reschedules-fourth-global-ai-summit-to-september-2027-2653674
+
+### Science AI
+
+- **ICLR 2027 (15th International Conference on Learning Representations)** — April 26–30, 2027 (main conference April 26–28, workshops April 29–30), Moscone Center, San Francisco, CA, USA. [Science AI, Agentic AI]
+  Why it matters: One of the three flagship machine-learning research conferences. This resolves earlier deferrals: the official site now names the venue (an older indexed page still says "to be announced").
+  Source: https://iclr.cc/Conferences/2027
+
+- **KDD 2027 (ACM SIGKDD)** — August 1–5, 2027, San José McEnery Convention Center, San Jose, CA, USA. [Enterprise AI, Science AI]
+  Why it matters: ACM's flagship data-mining and applied data-science conference, with an Applied Data Science track and an AI for Sciences track.
+  Source: https://kdd2027.kdd.org/
+
+- **ECAI 2027 (30th European Conference on Artificial Intelligence)** — October 2–7, 2027 (main conference October 4–7), Athens, Greece. [Science AI]
+  Why it matters: Europe's flagship general AI research conference, organized by EurAI with the Hellenic AI Society.
+  Source: https://www.eurai.org/ecai
+
+### Genomic/Bio AI
+
+- **CSHL Probabilistic Modeling in Genomics 2027** — March 1–4, 2027, Cold Spring Harbor Laboratory, New York, USA. [Genomic/Bio AI]
+  Why it matters: Established Cold Spring Harbor meeting covering machine learning in genomics and population genomics, both close to genomic-selection methods. **Abstract deadline: January 8, 2027.**
+  Source: https://meetings.cshl.edu/meetings.aspx?meet=PROBGEN
+
+- **CSHL Genome Informatics 2027** — November 3–5, 2027, Cold Spring Harbor Laboratory, New York, USA. [Genomic/Bio AI]
+  Why it matters: Major genome-informatics meeting with an "AI, ML and Integrative Omics" topic and pangenome sessions; abstracts due August 13, 2027.
+  Source: https://meetings.cshl.edu/meetings.aspx?meet=INFO
+
+Checked and deferred: **ICAR 2027** (Pau, France; no dates or AI programme found); **HAICON27**, **AI4Sci Korea 2027** and a **RIKEN AI for Science symposium** (March 2027), none confirmed by an organizer source; **Keystone Plant and Microbe Engineering for Sustainability** (Vancouver; listing dates conflict). No new qualifying Agriculture AI event was found. No date, venue or cancellation change was identified for tracked events, though not every tracked event was individually rechecked.
+
 ## Week of 2026-12-21
 
 ### Enterprise AI
